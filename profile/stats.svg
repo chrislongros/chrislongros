@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Christos Longros&#39; GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 148, Total Commits  : 4422, Total PRs: 236, Total Issues: 17, Contributed to (last year): 34</desc>
+        <desc id="descId">Total Stars Earned: 148, Total Commits  : 4433, Total PRs: 236, Total Issues: 17, Contributed to (last year): 34</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 48.106532253900035;
+        stroke-dashoffset: 47.67777800490858;
       }
     }
   
